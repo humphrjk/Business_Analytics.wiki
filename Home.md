@@ -5,6 +5,6 @@ https://www.youtube.com/c/codebasics
 https://www.youtube.com/c/ExcelTutorials
 ## Data Science Guru
 https://www.youtube.com/c/DataTalks
-## What You Need To Now In Stats
+## What You Need To Know In Stats
 https://www.youtube.com/c/joshstarmer
 
