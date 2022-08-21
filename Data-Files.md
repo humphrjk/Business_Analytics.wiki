@@ -7,5 +7,5 @@
 [AirPassengers.csv](https://github.com/humphrjk/Business_Analytics/files/9388296/AirPassengers.csv)
 
 
-[transactions.csv](https://github.com/humphrjk/Business_Analytics/files/9389371/transactions.csv)
+
 
