@@ -16,6 +16,8 @@
 
 [diabetes_binary_5050split_health_indicators_BRFSS2015.csv](https://github.com/humphrjk/Business_Analytics/files/9411284/diabetes_binary_5050split_health_indicators_BRFSS2015.csv)
 
+[stock_data.csv](https://github.com/humphrjk/Business_Analytics/files/9419978/stock_data.csv)
+
 
 [Shrewsbury Survey Fall 22.csv](https://github.com/humphrjk/Business_Analytics/files/9418256/Shrewsbury.Survey.Fall.22.csv)
 
@@ -38,4 +40,12 @@
 
 [NetflixOriginals.csv](https://github.com/humphrjk/Business_Analytics/files/9418726/NetflixOriginals.csv)
 
+
+[stock_data.xlsx](https://github.com/humphrjk/Business_Analytics/files/9419980/stock_data.xlsx)
+
+[stocks_weather.xlsx](https://github.com/humphrjk/Business_Analytics/files/9419981/stocks_weather.xlsx)
+
+[new.csv](https://github.com/humphrjk/Business_Analytics/files/9419982/new.csv)
+
+[new.xlsx](https://github.com/humphrjk/Business_Analytics/files/9419983/new.xlsx)
 
