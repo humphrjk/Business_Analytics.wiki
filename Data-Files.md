@@ -19,3 +19,23 @@
 
 [Shrewsbury Survey Fall 22.csv](https://github.com/humphrjk/Business_Analytics/files/9418256/Shrewsbury.Survey.Fall.22.csv)
 
+
+[HRDataset_v14.csv](https://github.com/humphrjk/Business_Analytics/files/9418713/HRDataset_v14.csv)
+
+[Advertising.csv](https://github.com/humphrjk/Business_Analytics/files/9418714/Advertising.csv)
+
+
+[kc_house_data.csv](https://github.com/humphrjk/Business_Analytics/files/9418716/kc_house_data.csv)
+
+
+[police_deaths_in_america_v3.csv](https://github.com/humphrjk/Business_Analytics/files/9418717/police_deaths_in_america_v3.csv)
+
+
+[20222703 Causes Of Death Clean Output V2.0.csv](https://github.com/humphrjk/Business_Analytics/files/9418724/20222703.Causes.Of.Death.Clean.Output.V2.0.csv)
+
+
+[20220327 annual-number-of-deaths-by-cause.csv](https://github.com/humphrjk/Business_Analytics/files/9418725/20220327.annual-number-of-deaths-by-cause.csv)
+
+[NetflixOriginals.csv](https://github.com/humphrjk/Business_Analytics/files/9418726/NetflixOriginals.csv)
+
+
