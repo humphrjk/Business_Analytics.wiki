@@ -15,6 +15,7 @@
 [Milk production.csv](https://github.com/humphrjk/Business_Analytics/files/9389706/Milk.production.csv)
 
 [diabetes_binary_5050split_health_indicators_BRFSS2015.csv](https://github.com/humphrjk/Business_Analytics/files/9411284/diabetes_binary_5050split_health_indicators_BRFSS2015.csv)
+[weather_data.xls](https://github.com/humphrjk/Business_Analytics/files/9445765/weather_data.xls)
 
 [stock_data.csv](https://github.com/humphrjk/Business_Analytics/files/9419978/stock_data.csv)
 
@@ -51,3 +52,38 @@
 
 [weather_data.csv](https://github.com/humphrjk/Business_Analytics/files/9440989/weather_data.csv)
 
+[weather_by_cities.csv](https://github.com/humphrjk/Business_Analytics/files/9445771/weather_by_cities.csv)
+
+
+[weather.csv](https://github.com/humphrjk/Business_Analytics/files/9445778/weather.csv)
+
+
+[weather2.csv](https://github.com/humphrjk/Business_Analytics/files/9445780/weather2.csv)
+
+
+[weather3.csv](https://github.com/humphrjk/Business_Analytics/files/9445784/weather3.csv)
+
+
+[stocks.xlsx](https://github.com/humphrjk/Business_Analytics/files/9445786/stocks.xlsx)
+
+
+[stocks_3_levels.xlsx](https://github.com/humphrjk/Business_Analytics/files/9445789/stocks_3_levels.xlsx)
+
+
+[survey.xls](https://github.com/humphrjk/Business_Analytics/files/9445795/survey.xls)
+
+
+[aapl.csv](https://github.com/humphrjk/Business_Analytics/files/9445797/aapl.csv)
+
+[aapl_no_dates.csv](https://github.com/humphrjk/Business_Analytics/files/9445801/aapl_no_dates.csv)
+
+[wmt.csv](https://github.com/humphrjk/Business_Analytics/files/9445802/wmt.csv)
+
+
+[msft.csv](https://github.com/humphrjk/Business_Analytics/files/9445819/msft.csv)
+
+
+[fb.csv](https://github.com/humphrjk/Business_Analytics/files/9445821/fb.csv)
+
+
+[customers.csv](https://github.com/humphrjk/Business_Analytics/files/9445822/customers.csv)
