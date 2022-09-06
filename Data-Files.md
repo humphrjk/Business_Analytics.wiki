@@ -87,3 +87,6 @@
 
 
 [customers.csv](https://github.com/humphrjk/Business_Analytics/files/9445822/customers.csv)
+
+
+[weather replace.csv](https://github.com/humphrjk/Business_Analytics/files/9492493/weather.replace.csv)
