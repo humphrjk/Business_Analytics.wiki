@@ -102,3 +102,6 @@
 
 
 [Facebook Prophet Thermo Stock.csv](https://github.com/humphrjk/Business_Analytics/files/11072757/Facebook.Prophet.Thermo.Stock.csv)
+
+
+[Facebook Prophet Natural Gas Stock.csv](https://github.com/humphrjk/Business_Analytics/files/11072843/Facebook.Prophet.Natural.Gas.Stock.csv)
