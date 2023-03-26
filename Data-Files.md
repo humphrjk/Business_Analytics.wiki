@@ -105,4 +105,5 @@
 
 [Facebook Prophet Natural Gas Stock.csv](https://github.com/humphrjk/Business_Analytics/files/11072843/Facebook.Prophet.Natural.Gas.Stock.csv)
 
+[Facebook Prophet Crude Oil.csv](https://github.com/humphrjk/Business_Analytics/files/11072874/Facebook.Prophet.Crude.Oil.csv)
 
