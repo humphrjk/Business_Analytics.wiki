@@ -90,3 +90,5 @@
 
 
 [weather replace.csv](https://github.com/humphrjk/Business_Analytics/files/9492493/weather.replace.csv)
+
+[Facebook Prophet Pneumonia.csv](https://github.com/humphrjk/Business_Analytics/files/11072689/Facebook.Prophet.Pneumonia.csv)
