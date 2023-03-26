@@ -14,8 +14,10 @@
 
 [Milk production.csv](https://github.com/humphrjk/Business_Analytics/files/9389706/Milk.production.csv)
 
-[diabetes_binary_5050split_health_indicators_BRFSS2015.csv](https://github.com/humphrjk/Business_Analytics/files/9411284/diabetes_binary_5050split_health_indicators_BRFSS2015.csv)
+[diabetes_binary_5050split_health_indicators_BRFSS2015.csv]
+(https://github.com/humphrjk/Business_Analytics/files/9411284/diabetes_binary_5050split_health_indicators_BRFSS2015.csv)
 [weather_data.xls](https://github.com/humphrjk/Business_Analytics/files/9445765/weather_data.xls)
+
 
 [stock_data.csv](https://github.com/humphrjk/Business_Analytics/files/9419978/stock_data.csv)
 
@@ -92,3 +94,11 @@
 [weather replace.csv](https://github.com/humphrjk/Business_Analytics/files/9492493/weather.replace.csv)
 
 [Facebook Prophet Pneumonia.csv](https://github.com/humphrjk/Business_Analytics/files/11072689/Facebook.Prophet.Pneumonia.csv)
+
+
+[Facebook Prophet Flu.csv](https://github.com/humphrjk/Business_Analytics/files/11072754/Facebook.Prophet.Flu.csv)
+
+[Facebook Prophet Crude Oil.csv](https://github.com/humphrjk/Business_Analytics/files/11072756/Facebook.Prophet.Crude.Oil.csv)
+
+
+[Facebook Prophet Thermo Stock.csv](https://github.com/humphrjk/Business_Analytics/files/11072757/Facebook.Prophet.Thermo.Stock.csv)
