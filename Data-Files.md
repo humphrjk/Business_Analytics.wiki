@@ -98,10 +98,11 @@
 
 [Facebook Prophet Flu.csv](https://github.com/humphrjk/Business_Analytics/files/11072754/Facebook.Prophet.Flu.csv)
 
-[Facebook Prophet Crude Oil.csv](https://github.com/humphrjk/Business_Analytics/files/11072756/Facebook.Prophet.Crude.Oil.csv)
 
 
 [Facebook Prophet Thermo Stock.csv](https://github.com/humphrjk/Business_Analytics/files/11072757/Facebook.Prophet.Thermo.Stock.csv)
 
 
 [Facebook Prophet Natural Gas Stock.csv](https://github.com/humphrjk/Business_Analytics/files/11072843/Facebook.Prophet.Natural.Gas.Stock.csv)
+
+[Facebook Prophet Crude Oil.csv](https://github.com/humphrjk/Business_Analytics/files/11072867/Facebook.Prophet.Crude.Oil.csv)
