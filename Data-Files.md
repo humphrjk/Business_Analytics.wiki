@@ -108,3 +108,6 @@
 [Facebook Prophet Crude Oil.csv](https://github.com/humphrjk/Business_Analytics/files/11072874/Facebook.Prophet.Crude.Oil.csv)
 
 [Facebook Prophet Crude Oil1.csv](https://github.com/humphrjk/Business_Analytics/files/11072877/Facebook.Prophet.Crude.Oil1.csv)
+
+
+[Facebook Prophet Natural Gas Stock1.csv](https://github.com/humphrjk/Business_Analytics/files/11073098/Facebook.Prophet.Natural.Gas.Stock1.csv)
