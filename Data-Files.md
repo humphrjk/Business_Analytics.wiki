@@ -37,7 +37,7 @@ ness_Analytics/files/9445765/weather_data.xls)
 [Advertising.csv](https://github.com/humphrjk/Business_Analytics/files/9418714/Advertising.csv)
 
 
-[kc_house_data.csv](https://github.com/humphrjk/Business_Analytics/files/9418716/kc_house_data.csv)
+
 
 
 [police_deaths_in_america_v3.csv](https://github.com/humphrjk/Business_Analytics/files/9418717/police_deaths_in_america_v3.csv)
