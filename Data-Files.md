@@ -121,3 +121,6 @@ ness_Analytics/files/9445765/weather_data.xls)
 
 
 [Facebook Prophet Bitcoin.csv](https://github.com/humphrjk/Business_Analytics/files/11073112/Facebook.Prophet.Bitcoin.csv)
+
+
+[kc_house_data.csv](https://github.com/humphrjk/Business_Analytics/files/15046420/kc_house_data.csv)
